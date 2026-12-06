@@ -1,4 +1,4 @@
-El código brinda la solicuión a este problema:
+El código brinda la solución a este problema:
 
 Se dispone de una matriz que contiene información de inventario, con el siguiente formato: [Código del artículo, Nombre del artículo, Stock actual, Stock mínimo requerido] 
 Se requiere desarrollar una herramienta que determine qué artículos necesitan ser reabastecidos. 
